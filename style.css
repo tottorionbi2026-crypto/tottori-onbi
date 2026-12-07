@@ -258,3 +258,15 @@ details[open] summary.pm-toc-head{margin-bottom:8px}
   .pm-toc{padding:14px 16px}
 }
 @media(min-width:901px){.cards{grid-template-columns:repeat(3,1fr)}.card{min-height:240px}}
+
+/* ===== 開催終了・お礼 ===== */
+.event-status{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:14px;padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.event-status span{display:inline-block;padding:4px 14px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;letter-spacing:.12em}
+.thanks{background:#fff}
+.thanks-inner{max-width:780px;margin:0 auto}
+.thanks-title{font-family:"Shippori Mincho","Noto Serif JP",serif;font-size:32px;font-weight:600;margin:8px 0 34px;letter-spacing:.06em}
+.thanks-body p{font-size:15px;line-height:2.1;margin:0 0 1.2em;text-indent:1em}
+.thanks-sign{margin-top:36px;text-align:right;font-family:"Shippori Mincho","Noto Serif JP",serif;font-size:16px;line-height:2}
+.thanks-date{font-size:14px;color:var(--muted)}
+.thanks{scroll-margin-top:80px}
+@media(max-width:700px){.thanks-title{font-size:24px;margin-bottom:24px}.thanks-body p{font-size:14px}.thanks-sign{font-size:15px}}
